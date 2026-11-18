@@ -96,13 +96,19 @@ export default function DetailsPage() {
     );
   }
 
-  // Not found
+  // Not found — tell search engines not to index this page so it isn't
+  // treated as a Soft 404.
   if (isError || !movie) {
     return (
       <div
         className="min-h-screen flex items-center justify-center px-4"
         style={{ background: "#0e0e0e" }}
       >
+        <SEO
+          title="Movie Not Found - ChwiiX"
+          description="The movie you're looking for doesn't exist."
+          noindex
+        />
         <div className="text-center">
           <h1
             className="text-4xl font-extrabold text-white mb-4"

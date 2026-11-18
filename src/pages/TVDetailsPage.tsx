@@ -61,6 +61,11 @@ const TVDetailsPage = () => {
         className="min-h-screen flex items-center justify-center px-4"
         style={{ background: "#0e0e0e" }}
       >
+        <SEO
+          title="Series Not Found - ChwiiX"
+          description="The series you're looking for doesn't exist."
+          noindex
+        />
         <div className="text-center">
           <h1
             className="text-4xl font-extrabold text-white mb-4"

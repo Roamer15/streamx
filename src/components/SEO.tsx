@@ -5,11 +5,24 @@ interface SEOProps {
   description: string;
   image?: string;
   type?: "website" | "video.movie" | "video.tv_show";
+  /** Override the canonical URL. Defaults to the current page URL. */
+  canonical?: string;
+  /** Tell search engines not to index this page (e.g. "not found" pages). */
+  noindex?: boolean;
 }
 
-export default function SEO({ title, description, image, type = "website" }: SEOProps) {
+export default function SEO({
+  title,
+  description,
+  image,
+  type = "website",
+  canonical,
+  noindex,
+}: SEOProps) {
   const url = typeof window !== "undefined" ? window.location.href : undefined;
   const fallbackImage = "https://chwiix.vercel.app/chwiiix.png";
+  // Canonical should point to the current page, not the homepage.
+  const canonicalUrl = canonical || url || "https://chwiix.vercel.app";
 
   return (
     <Helmet>
@@ -24,7 +37,8 @@ export default function SEO({ title, description, image, type = "website" }: SEO
       <meta name="twitter:title" content={title} />
       <meta name="twitter:description" content={description} />
       <meta name="twitter:image" content={image || fallbackImage} />
-      <link rel="canonical" href="https://chwiix.vercel.app" />.
+      {noindex && <meta name="robots" content="noindex" />}
+      <link rel="canonical" href={canonicalUrl} />
     </Helmet>
   );
 }
