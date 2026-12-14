@@ -2,34 +2,34 @@
 > ChwiiX helps you discover where to legally watch movies and TV shows across every genre. Browse anime, K-drama, Bollywood, horror, sci-fi, and 13+ other categories. Free, no account required.
 
 ## Key Pages
-- [Home](https://chwiix.vercel.app/): Main discovery hub with trending, latest, and top-rated content across all genres
-- [Movies](https://chwiix.vercel.app/movies): Browse all movies with infinite scroll pagination
-- [Series](https://chwiix.vercel.app/series): Browse all TV series with infinite scroll pagination
-- [Search](https://chwiix.vercel.app/search): Search for any movie or TV show by title, actor, or keyword
-- [Browse Categories](https://chwiix.vercel.app/browse): 18 genre-specific hubs (anime, K-drama, Bollywood, horror, sci-fi, etc.)
+- [Home](https://chwiix.omnyte.tech/): Main discovery hub with trending, latest, and top-rated content across all genres
+- [Movies](https://chwiix.omnyte.tech/movies): Browse all movies with infinite scroll pagination
+- [Series](https://chwiix.omnyte.tech/series): Browse all TV series with infinite scroll pagination
+- [Search](https://chwiix.omnyte.tech/search): Search for any movie or TV show by title, actor, or keyword
+- [Browse Categories](https://chwiix.omnyte.tech/browse): 18 genre-specific hubs (anime, K-drama, Bollywood, horror, sci-fi, etc.)
 
 ## Category Hubs
-- [Trending Now](https://chwiix.vercel.app/browse/trending): Day's trending movies
-- [Latest Movies](https://chwiix.vercel.app/browse/latest-movies): Currently in theaters / new releases
-- [Latest Series](https://chwiix.vercel.app/browse/latest-series): Currently airing TV shows
-- [Top Rated Movies](https://chwiix.vercel.app/browse/top-rated-movies): Highest-rated movies all-time
-- [Top Rated Series](https://chwiix.vercel.app/browse/top-rated-series): Highest-rated TV series all-time
-- [Anime](https://chwiix.vercel.app/browse/anime): Japanese animation — seasonal, classics, hidden gems
-- [K-Drama](https://chwiix.vercel.app/browse/k-drama): Korean dramas — romance, thriller, historical, fantasy
-- [Bollywood](https://chwiix.vercel.app/browse/bollywood): Indian cinema — latest and classic Hindi films
-- [Animation](https://chwiix.vercel.app/browse/animation): Animated series and films (non-anime)
-- [Martial Arts](https://chwiix.vercel.app/browse/martial-arts): Action cinema from China/Hong Kong
-- [Horror](https://chwiix.vercel.app/browse/horror): Horror movies across sub-genres
-- [Comedy](https://chwiix.vercel.app/browse/comedy): Comedy films and series
-- [Sci-Fi](https://chwiix.vercel.app/browse/sci-fi): Science fiction movies and series
-- [Thriller](https://chwiix.vercel.app/browse/thriller): Thriller and suspense
-- [Romance](https://chwiix.vercel.app/browse/romance): Romantic films
-- [Documentaries](https://chwiix.vercel.app/browse/documentaries): Documentary films
-- [Nollywood](https://chwiix.vercel.app/browse/nollywood): Nigerian cinema
+- [Trending Now](https://chwiix.omnyte.tech/browse/trending): Day's trending movies
+- [Latest Movies](https://chwiix.omnyte.tech/browse/latest-movies): Currently in theaters / new releases
+- [Latest Series](https://chwiix.omnyte.tech/browse/latest-series): Currently airing TV shows
+- [Top Rated Movies](https://chwiix.omnyte.tech/browse/top-rated-movies): Highest-rated movies all-time
+- [Top Rated Series](https://chwiix.omnyte.tech/browse/top-rated-series): Highest-rated TV series all-time
+- [Anime](https://chwiix.omnyte.tech/browse/anime): Japanese animation — seasonal, classics, hidden gems
+- [K-Drama](https://chwiix.omnyte.tech/browse/k-drama): Korean dramas — romance, thriller, historical, fantasy
+- [Bollywood](https://chwiix.omnyte.tech/browse/bollywood): Indian cinema — latest and classic Hindi films
+- [Animation](https://chwiix.omnyte.tech/browse/animation): Animated series and films (non-anime)
+- [Martial Arts](https://chwiix.omnyte.tech/browse/martial-arts): Action cinema from China/Hong Kong
+- [Horror](https://chwiix.omnyte.tech/browse/horror): Horror movies across sub-genres
+- [Comedy](https://chwiix.omnyte.tech/browse/comedy): Comedy films and series
+- [Sci-Fi](https://chwiix.omnyte.tech/browse/sci-fi): Science fiction movies and series
+- [Thriller](https://chwiix.omnyte.tech/browse/thriller): Thriller and suspense
+- [Romance](https://chwiix.omnyte.tech/browse/romance): Romantic films
+- [Documentaries](https://chwiix.omnyte.tech/browse/documentaries): Documentary films
+- [Nollywood](https://chwiix.omnyte.tech/browse/nollywood): Nigerian cinema
 
 ## Detail Pages (Dynamic)
-- Movie Detail: `https://chwiix.vercel.app/details/movie/{tmdb_id}` — Full info, cast, trailer, where to watch
-- TV Series Detail: `https://chwiix.vercel.app/details/tv/{tmdb_id}` — Seasons, episodes, cast, where to watch
+- Movie Detail: `https://chwiix.omnyte.tech/details/movie/{tmdb_id}` — Full info, cast, trailer, where to watch
+- TV Series Detail: `https://chwiix.omnyte.tech/details/tv/{tmdb_id}` — Seasons, episodes, cast, where to watch
 
 ## Data Source
 All movie and TV metadata sourced from [The Movie Database (TMDB)](https://www.themoviedb.org/) API.
@@ -41,11 +41,11 @@ ChwiiX does not host content — we link to legal streaming services.
 
 ## Brand & Contact
 - Name: ChwiiX
-- Website: https://chwiix.vercel.app
+- Website: https://chwiix.omnyte.tech
 - Description: Free streaming discovery platform for movies and TV shows
 - GitHub: https://github.com/your-org/streamx
-- Contact: hello@chwiix.vercel.app (replace with real email)
+- Contact: bilsina06@gmail.com
 
 ## Licensing
-Content metadata © TMDB. ChwiiX UI/UX © 2024 ChwiiX.
+Content metadata © TMDB. ChwiiX UI/UX © 2026 ChwiiX.
 This llms.txt file is provided for AI crawler orientation only.

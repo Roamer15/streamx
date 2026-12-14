@@ -8,13 +8,13 @@
   "theme_color": "#111827",
   "icons": [
     {
-      "src": "/chwiix.svg",
+      "src": "/chwiiix.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"
     },
     {
-      "src": "/chwiix.svg",
+      "src": "/chwiiix.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "maskable"

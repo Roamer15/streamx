@@ -22,7 +22,7 @@ export default defineConfig(({ mode }) => {
         display: "standalone",
         start_url: "/",
         icons: [
-          { src: "/chwiix.svg", sizes: "any", type: "image/svg+xml" },
+          { src: "/chwiiix.svg", sizes: "any", type: "image/svg+xml" },
         ],
       },
       workbox: {

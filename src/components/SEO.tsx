@@ -20,9 +20,9 @@ export default function SEO({
   noindex,
 }: SEOProps) {
   const url = typeof window !== "undefined" ? window.location.href : undefined;
-  const fallbackImage = "https://chwiix.vercel.app/chwiiix.png";
+  const fallbackImage = "https://chwiix.omnyte.tech/chwiix.png";
   // Canonical should point to the current page, not the homepage.
-  const canonicalUrl = canonical || url || "https://chwiix.vercel.app";
+  const canonicalUrl = canonical || url || "https://chwiix.omnyte.tech";
 
   return (
     <Helmet>
