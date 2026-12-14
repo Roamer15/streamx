@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import { useNavigate } from "react-router";
 import { tmdbImage } from "../services/api";
 import type { Movie } from "../types/media.types";
+import SEO from "../components/SEO";
 
 export default function Favourites() {
   const [favourites, setFavourites] = useState<Movie[]>([]);
@@ -52,6 +53,11 @@ export default function Favourites() {
       className="min-h-screen px-6 md:px-14 py-10"
       style={{ background: "#0e0e0e" }}
     >
+      <SEO
+        title="My Favourites - ChwiiX"
+        description="Your saved movies and TV shows on ChwiiX."
+        canonical="https://chwiix.omnyte.tech/favourites"
+      />
       <div className="max-w-7xl mx-auto">
         {/* Header */}
         <div className="mb-8">

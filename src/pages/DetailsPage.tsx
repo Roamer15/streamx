@@ -108,6 +108,7 @@ export default function DetailsPage() {
           title="Movie Not Found - ChwiiX"
           description="The movie you're looking for doesn't exist."
           noindex
+          canonical={`https://chwiix.omnyte.tech/details/movie/${id}`}
         />
         <div className="text-center">
           <h1

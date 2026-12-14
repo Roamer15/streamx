@@ -48,6 +48,7 @@ const Search = () => {
       <SEO
         title={query ? `Search: ${query} - ChwiiX` : "Search - ChwiiX"}
         description="Search for movies and TV shows on ChwiiX."
+        canonical={`https://chwiix.omnyte.tech/search${query ? `?q=${encodeURIComponent(query)}` : ''}`}
       />
       <div className="max-w-7xl mx-auto">
         {/* Header */}

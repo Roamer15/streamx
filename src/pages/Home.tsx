@@ -36,6 +36,7 @@ export default function Home() {
       <SEO
         title="ChwiiX - Discover Movies & TV Shows"
         description="Browse trending, latest, and top-rated movies and TV shows across every genre. Watch anime, K-drama, Bollywood, and more on ChwiiX."
+        canonical="https://chwiix.omnyte.tech"
       />
       <Hero />
 
