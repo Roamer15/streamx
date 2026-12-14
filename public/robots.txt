@@ -1,5 +1,58 @@
+# ChwiiX robots.txt
+# Allows all crawlers by default; explicit allows for AI search citability bots
+
 User-agent: *
 Allow: /
-Disallow: /favourites
 
+# Disallow private/user-specific routes
+Disallow: /favourites
+Disallow: /settings
+Disallow: /account
+Disallow: /api/
+
+# Explicit ALLOW for AI search citability crawlers
+# These control whether content can be CITED in AI search results (ChatGPT Search, Claude, Perplexity)
+# They do NOT control model training (see GPTBot, Google-Extended, etc. below)
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+# Training crawlers — allow/block based on licensing preference
+# GPTBot: OpenAI model training (NOT ChatGPT Search)
+# Google-Extended: Gemini/Vertex training + grounding (NOT Google Search)
+# CCBot: Common Crawl (training data for many models)
+# Applebot-Extended: Apple Intelligence training opt-out
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Other notable bots
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+# Sitemap location
 Sitemap: https://chwiix.vercel.app/sitemap.xml
+
+# Host preference
+Host: https://chwiix.vercel.app
