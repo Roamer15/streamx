@@ -52,7 +52,7 @@ User-agent: DuckDuckBot
 Allow: /
 
 # Sitemap location
-Sitemap: https://chwiix.vercel.app/sitemap.xml
+Sitemap: https://chwiix.omnyte.tech/sitemap.xml
 
 # Host preference
-Host: https://chwiix.vercel.app
+Host: https://chwiix.omnyte.tech

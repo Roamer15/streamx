@@ -3,7 +3,7 @@
 import { CATEGORIES } from '../src/data/catalog.js';
 
 const TMDB_BASE = 'https://api.themoviedb.org/3';
-const SITE_URL = 'https://chwiix.vercel.app';
+const SITE_URL = 'https://chwiix.omnyte.tech';
 const PAGES_PER_CATEGORY = 10;
 
 async function fetchPage(path: string, apiKey: string, page: number): Promise<number[]> {
