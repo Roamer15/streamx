@@ -1,7 +1,7 @@
 import { useEffect, useRef } from "react";
 import useInfiniteMovies from "../hooks/useInfiniteMovies";
 import type { Movie } from "../types/media.types";
-import { useNavigate } from "react-router";
+import { useNavigate, useLocation } from "react-router";
 import MovieCard from "../components/MovieCard";
 import SkeletonLoader from "../components/SkeletonLoader";
 import SEO from "../components/SEO";
@@ -24,6 +24,8 @@ export default function MediaGridPage({
   seoTitle,
   seoDescription,
 }: MediaGridPageProps) {
+  const location = useLocation();
+  const canonicalUrl = `https://chwiix.omnyte.tech${location.pathname}`;
   const { movies, error, loading, loadingMore, hasMore, loadMore } =
     useInfiniteMovies(url);
   const navigate = useNavigate();
@@ -45,7 +47,7 @@ export default function MediaGridPage({
 
   return (
     <div className="min-h-screen text-white px-6 md:px-14 py-10" style={{ background: "#0e0e0e" }}>
-      <SEO title={seoTitle} description={seoDescription} />
+      <SEO title={seoTitle} description={seoDescription} canonical={canonicalUrl} />
       <div className="max-w-7xl mx-auto">
         {/* Page title */}
         <h1

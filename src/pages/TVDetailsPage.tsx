@@ -65,6 +65,7 @@ const TVDetailsPage = () => {
           title="Series Not Found - ChwiiX"
           description="The series you're looking for doesn't exist."
           noindex
+          canonical={`https://chwiix.omnyte.tech/details/tv/${id}`}
         />
         <div className="text-center">
           <h1
@@ -101,6 +102,7 @@ const TVDetailsPage = () => {
         description={tvDetails.overview ? tvDetails.overview.slice(0, 160) : `Watch ${tvDetails.name} online on ChwiiX.`}
         image={tmdbImage(tvDetails.backdrop_path, "w1280")}
         type="video.tv_show"
+        canonical={`https://chwiix.omnyte.tech/details/tv/${id}`}
       />
       <div className="px-6 md:px-14 pt-8 pb-6 grid grid-cols-1 lg:grid-cols-3 gap-8 lg:gap-10 items-start">
         <div className="lg:col-span-2 order-1" ref={playerSectionRef}>
