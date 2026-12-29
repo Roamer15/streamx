@@ -144,7 +144,8 @@ export default function DetailsPage() {
         description={movie.overview ? movie.overview.slice(0, 160) : `Watch ${movie.title} online on ChwiiX.`}
         image={tmdbImage(movie.backdrop_path, "w1280")}
         type="video.movie"
-      />
+        canonical={`https://chwiix.omnyte.tech/details/movie/${id}`}
+/>
       <div className="px-6 md:px-14 pt-8 pb-6 grid grid-cols-1 lg:grid-cols-3 gap-8 lg:gap-10 items-start">
         <div className="lg:col-span-2 order-1">
           <VideoPlayer
